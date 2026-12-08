@@ -1,0 +1,501 @@
+{
+ "account": "17841454029207857",
+ "connector": "instagram",
+ "base_url": "https://webscanx.com/social/",
+ "days": [
+  {
+   "date": "2026-12-08",
+   "actions": [
+    {
+     "action": "create_carousel_post",
+     "params": {
+      "image_urls": [
+       "https://webscanx.com/social/2026-12-08_carousel_01.jpg",
+       "https://webscanx.com/social/2026-12-08_carousel_02.jpg",
+       "https://webscanx.com/social/2026-12-08_carousel_03.jpg",
+       "https://webscanx.com/social/2026-12-08_carousel_04.jpg",
+       "https://webscanx.com/social/2026-12-08_carousel_05.jpg",
+       "https://webscanx.com/social/2026-12-08_carousel_06.jpg",
+       "https://webscanx.com/social/2026-12-08_carousel_07.jpg",
+       "https://webscanx.com/social/2026-12-08_carousel_08.jpg"
+      ],
+      "caption": "6 website words every business owner should know 📖\nPage speed. HTTPS. Title tag. Alt text. Broken link. AI visibility.\nSwipe for what each one means, in plain English, and why it matters for your business.\nWhich one was new to you? Tell us in the comments 👇\n💾 Save this so you have it the next time your developer starts using jargon.\n#websitetips #seo #webdesign #smallbusiness #digitalmarketing #aiseo #websiteaudit"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-08_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-09_post.jpg",
+      "caption": "Your visitors won't complain. They'll just leave. 💬\nSlow pages, menus you can't tap, \"Not secure\" warnings… most people simply close the tab and go to the next result.\nWebScanX tells you what they won't. 21 checks, one score, free to start → webscanx.com\nTag someone who needs to read this 👀\n#ux #websitetips #customerexperience #websiteaudit #smallbusinessowner #seo #webdesign"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "actions": [
+    {
+     "action": "create_video_post",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-10_reel.mp4",
+      "caption": "Your website has a to-do list you've never seen. 📝\nSlow images. Missing titles. Broken links. Security gaps. Invisible to AI.\nHow many would be on yours? Find all of it in one scan, free to start → link in bio\n#reels #websiteaudit #seo #aiseo #websitetips #webdevelopment #smallbusiness",
+      "share_to_feed": true,
+      "thumb_offset": 2300
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-10_reel.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-11_post.jpg",
+      "caption": "Launching (or relaunching) a website? Run through this first ✅\n☐ Every page has its own title\n☐ Images compressed\n☐ HTTPS on every page\n☐ No broken links\n☐ Looks right on a phone\n☐ Contact form actually sends\n☐ Search engines & AI tools can read it\nThen run a full audit at webscanx.com to catch what a checklist can't.\n💾 Save this for your next launch.\n#websitelaunch #launchchecklist #webdesign #webdevelopment #seo #websiteaudit #startupindia"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-11_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-12_post.jpg",
+      "caption": "Your website's 2026 bill is due 🧾\nSix things on it nobody has checked all year: page speed, HTTPS, title tags, broken links, mobile layout and AI visibility.\nPay it the easy way: one audit, 21 categories, one score, free to start → webscanx.com\nStart 2027 with a clean receipt ✨\n#yearend #newyear2027 #websitemaintenance #websiteaudit #seo #smallbusiness #digitalmarketing"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-13_post.jpg",
+      "caption": "Expectation: \"My website is live. Customers will find me.\" 😌\nReality: websites need check-ups too. Security warnings, poor rankings and slow pages creep in quietly.\nClose the gap with a free-to-start audit → webscanx.com\nRelatable? Share it with someone who just launched their site 🔁\n#expectationvsreality #relatable #websitetips #seo #websiteaudit #smallbusinesslife #webdesign"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-13_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-14_post.jpg",
+      "caption": "🎄 12 Days of Website Fixes starts today! One small, doable fix every day until 25 December. Follow along and save each one.\n\nDay 1/12 🛠️ Compress your images\n\nWhy it matters: Oversized photos are one of the biggest reasons pages load slowly, especially on mobile data.\nHow to fix it: Resize photos to the size they're shown at, then save them as WebP or a compressed JPEG.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #pagespeed #imageoptimization #webperformance"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-14_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-15_post.jpg",
+      "caption": "Day 2/12 🛠️ Give every page its own title\n\nWhy it matters: Search results show your title first. Duplicate titles make your own pages compete with each other.\nHow to fix it: Write a clear, unique title for each page (about 50–60 characters): what you offer, and where.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #seo #titletags #searchengineoptimization"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-15_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-16_post.jpg",
+      "caption": "Day 3/12 🛠️ Write meta descriptions\n\nWhy it matters: It's the short text under your title in search results. A good one earns the click.\nHow to fix it: Write 1–2 sentences for each key page that say what you do and why someone should click.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #seo #metadescription #googleranking"
+     }
+    },
+    {
+     "action": "create_video_post",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-16_reel.mp4",
+      "caption": "You have seconds, not minutes, to make a first impression online ⏱️\nSlow first load. \"Not secure\" warnings. Tiny text on mobile. Pop-up overload. Any one of them sends visitors straight back to search.\nSpot them all in one scan, free to start → link in bio\n#reels #websitetips #ux #firstimpressions #websiteaudit #seo #smallbusiness",
+      "share_to_feed": true,
+      "thumb_offset": 1900
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-16_story.jpg"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-16_reel.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-17_post.jpg",
+      "caption": "Day 4/12 🛠️ Use HTTPS everywhere\n\nWhy it matters: Pages without HTTPS can show a “Not secure” warning that scares visitors away.\nHow to fix it: Install an SSL certificate and redirect every http:// address to https://.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #https #websitesecurity #ssl"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-17_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-18_post.jpg",
+      "caption": "Day 5/12 🛠️ Fix broken links\n\nWhy it matters: Dead links frustrate visitors and waste search engines' time on your site.\nHow to fix it: Check your menu, footer and old blog posts. Update or remove links that lead to errors.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #brokenlinks #seo #websitemaintenance"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-18_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-19_post.jpg",
+      "caption": "Day 6/12 🛠️ Add alt text to images\n\nWhy it matters: Screen readers and search engines can't see images. They read the alt text instead.\nHow to fix it: Describe each important image in one short sentence. Decorative images can skip it.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #alttext #accessibility #a11y"
+     }
+    },
+    {
+     "action": "create_video_post",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-19_reel.mp4",
+      "caption": "3 website myths we need to stop believing 🙅\n1. \"If it looks good, it works.\"\n2. \"SEO is a one-time job.\"\n3. \"Only big brands need audits.\"\nWhich one did you believe? Be honest 👇\nFind out what's really going on with your site → link in bio\n#reels #websitemyths #seo #websitetips #websiteaudit #digitalmarketing #smallbusinessowner",
+      "share_to_feed": true,
+      "thumb_offset": 1800
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-19_story.jpg"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-19_reel.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-20_post.jpg",
+      "caption": "Day 7/12 🛠️ Make buttons thumb-friendly\n\nWhy it matters: Many of your visitors are on phones. Tiny buttons mean missed taps and lost leads.\nHow to fix it: Make buttons and links big enough to tap easily, with space between them.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #mobilefirst #ux #mobilefriendly"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-20_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-21_post.jpg",
+      "caption": "Day 8/12 🛠️ Make contacting you effortless\n\nWhy it matters: If people can't find your number in a few seconds, they call someone else.\nHow to fix it: Add a tap-to-call number and a WhatsApp button on every page, not just the contact page.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #whatsappbusiness #conversion #smallbusinessindia"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-21_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-22_post.jpg",
+      "caption": "Day 9/12 🛠️ Keep business details consistent\n\nWhy it matters: Different addresses or phone numbers across the web confuse customers and search engines.\nHow to fix it: Use the exact same name, address and phone on your site, Google Business Profile and directories.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #localseo #googlebusinessprofile #nap"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-22_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-23_post.jpg",
+      "caption": "Day 10/12 🛠️ Lazy-load lower images\n\nWhy it matters: Loading every image at once slows down the first screen people actually see.\nHow to fix it: Add loading=\"lazy\" to images further down the page so they load as visitors scroll.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #lazyloading #webperformance #pagespeed"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-23_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-24_post.jpg",
+      "caption": "Day 11/12 🛠️ Remove what you don't use\n\nWhy it matters: Old plugins, widgets and tracking scripts slow pages down and can add security risks.\nHow to fix it: Review your plugins and scripts. Delete what you no longer use and update the rest.\n\n💾 Save this. Follow for tomorrow's fix 🔔\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #wordpress #plugins #websitesecurity"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-24_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-25_post.jpg",
+      "caption": "Day 12/12 🛠️ Help AI understand your site\n\nWhy it matters: More people ask AI assistants for recommendations. They need clear text to understand you.\nHow to fix it: Say what you do, where and for whom in plain text, add an FAQ, and use structured data (schema).\n\n💾 Save this. That's all 12! 🎉 The full list is in today's reel.\nWant to know which fixes your site needs? Free to start → webscanx.com\n#12DaysOfWebsiteFixes #websitetips #websiteaudit #aiseo #geo #schemamarkup"
+     }
+    },
+    {
+     "action": "create_video_post",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-25_reel.mp4",
+      "caption": "Merry Christmas from WebScanX 🎄\nHere's the full #12DaysOfWebsiteFixes list in one reel. Save it, then fix one a day in the new year… or find every issue at once with a free audit → link in bio\nWhich fix are you starting with? 👇\n#reels #christmas #websitetips #websiteaudit #seo #webperformance #smallbusiness",
+      "share_to_feed": true,
+      "thumb_offset": 1600
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-25_story.jpg"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-25_reel.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "actions": [
+    {
+     "action": "create_carousel_post",
+     "params": {
+      "image_urls": [
+       "https://webscanx.com/social/2026-12-26_carousel_01.jpg",
+       "https://webscanx.com/social/2026-12-26_carousel_02.jpg",
+       "https://webscanx.com/social/2026-12-26_carousel_03.jpg",
+       "https://webscanx.com/social/2026-12-26_carousel_04.jpg",
+       "https://webscanx.com/social/2026-12-26_carousel_05.jpg",
+       "https://webscanx.com/social/2026-12-26_carousel_06.jpg",
+       "https://webscanx.com/social/2026-12-26_carousel_07.jpg"
+      ],
+      "caption": "2027 website resolutions you'll actually keep 🎯\n1. Load fast on mobile data\n2. Stay secure all year\n3. Refresh old content\n4. Get found by search and AI\n5. Measure, don't guess\nSwipe for how to do each one, then start with #5 today → webscanx.com\n💾 Save this and share it with whoever runs your website.\n#newyearresolutions #newyear2027 #websitetips #seo #aiseo #websiteaudit #smallbusiness"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-26_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "actions": [
+    {
+     "action": "create_video_post",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-27_reel.mp4",
+      "caption": "Your website in 2026 vs 2027 👀\nSlow, \"Not secure\" and invisible to AI… or fast, secure and ready for AI search?\nWhich one is yours? Comment 2026 or 2027 👇\nGet your free-to-start score → link in bio\n#reels #newyear2027 #websiteaudit #aiseo #websitesecurity #webperformance #glowup",
+      "share_to_feed": true,
+      "thumb_offset": 8800
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-27_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-28_post.jpg",
+      "caption": "Me on 1 January: new year, new me ✨\nMy website: still loading… ⏳\nTag the friend whose website needs a glow-up 😅\nFree-to-start audit → webscanx.com\n#newyearnewme #relatable #memes #websitetips #webdesign #websiteaudit #smallbusinesslife"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-28_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "actions": [
+    {
+     "action": "create_carousel_post",
+     "params": {
+      "image_urls": [
+       "https://webscanx.com/social/2026-12-29_carousel_01.jpg",
+       "https://webscanx.com/social/2026-12-29_carousel_02.jpg",
+       "https://webscanx.com/social/2026-12-29_carousel_03.jpg",
+       "https://webscanx.com/social/2026-12-29_carousel_04.jpg",
+       "https://webscanx.com/social/2026-12-29_carousel_05.jpg"
+      ],
+      "caption": "Your website check-up calendar 📅\nMonthly (~15 min): contact form, phone test, broken links\nQuarterly (~1 hr): full audit, updates, titles & descriptions\nYearly (~half a day): domain & SSL renewals, fresh content, full mobile review\n💾 Save this so you never have to remember it.\nStart with the quarterly audit, free → webscanx.com\n#websitemaintenance #checklist #websitetips #seo #websitesecurity #websiteaudit #smallbusiness"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-29_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "actions": [
+    {
+     "action": "create_video_post",
+     "params": {
+      "video_url": "https://webscanx.com/social/2026-12-30_reel.mp4",
+      "caption": "Do these 3 things before 31 December ⏳\n3️⃣ Test your contact form\n2️⃣ Check your site on a phone\n1️⃣ Run a free website audit\nStart 2027 knowing exactly where your website stands → link in bio\n#reels #newyear2027 #yearendchecklist #websitetips #websiteaudit #seo #smallbusiness",
+      "share_to_feed": true,
+      "thumb_offset": 1900
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-30_story.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "actions": [
+    {
+     "action": "create_image_post",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-31_post.jpg",
+      "caption": "Happy New Year from all of us at WebScanX 🎆\nThank you for following along in 2026. Here's to faster, safer and easier-to-find websites in 2027 🥂\nWhat's your one website goal for 2027? Tell us below 👇\n#happynewyear #newyear2027 #2027 #thankyou #websiteaudit #webscanx"
+     }
+    },
+    {
+     "action": "create_story",
+     "params": {
+      "image_url": "https://webscanx.com/social/2026-12-31_story.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
